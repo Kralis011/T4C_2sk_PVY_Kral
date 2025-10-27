@@ -1,0 +1,236 @@
+/* filepath: x:\PVY\4. ročník 1. pololetí\T4C_2sk_PVY_Kral\1 - Bouldering\SSSVT\style.css */
+
+html, body {
+    height: 100%;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #222;
+}
+
+/* HLAVIČKA */
+.header-top {
+    background: linear-gradient(90deg, #2182bc 60%, #1eb6e9 100%);
+    padding: 10px 16px 6px 16px;
+    color: #fff;
+    display: flex; /* flex pro hlavní rozložení */
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px 8px 0 0;
+    min-height: 60px;
+    gap: 16px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.header-logo img {
+    height: 44px;
+    display: block;
+}
+
+.header-logo > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header-title {
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: 0.5px;
+    margin: 0;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.08);
+}
+
+.header-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    margin-top: 4px;
+    color: #e0e0e0;
+}
+
+/* Login blok jako flexbox */
+.header-login {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    flex-direction: row;
+}
+
+.header-login .login-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-login i {
+    font-size: 1.1rem;
+}
+
+.header-login input[type="text"],
+.header-login input[type="password"] {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 3px;
+    font-size: 0.95rem;
+    background: #f5f5f5;
+    color: #222;
+    height: 28px;
+    box-sizing: border-box;
+}
+
+.header-login input[type="text"] {
+    width: 140px; 
+}
+
+.header-login input[type="password"] {
+    width: 100px;
+}
+
+.header-login .login-btn {
+    color: #ffd600;
+    font-weight: 700;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+    padding: 4px 6px;
+}
+
+.header-login .login-btn:hover {
+    color: #fff176;
+}
+
+.header-login .login-help {
+    color: #ffd600;
+    font-size: 0.85rem;
+    text-decoration: underline dotted;
+    cursor: pointer;
+}
+
+.header-login .login-radio {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+}
+
+.header-login .login-radio input[type="radio"] {
+    accent-color: #ffd600;
+}
+
+.header-login .icon-brace {
+    height: 42px;
+    width: 16px;
+    margin-right: 2px;
+    vertical-align: middle;
+}
+
+.header-login .icon-user {
+    height: 32px;
+    width: 32px;
+    margin-right: 6px;
+    background: #fcf8d2;
+    border-radius: 4px;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+/* DOLNÍ ČÁST HLAVIČKY (navigace) */
+.header-bottom {
+    background: #2182bc;
+    border-top: 1px solid #1976a5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* nav vlevo, akce vpravo */
+    padding: 0 16px;
+    height: 44px;
+    gap: 12px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex: 1 1 auto;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.98rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    line-height: 44px;
+    letter-spacing: 0.5px;
+    padding: 0 6px;
+}
+
+.nav-menu a.active,
+.nav-menu a:hover {
+    color: #ffd600;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-icons i {
+    font-size: 1.1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.header-icons i:hover {
+    color: #ffd600;
+}
+
+.header-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 8px;
+}
+
+.header-search input[type="text"] {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 3px;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-size: 0.95rem;
+    width: 160px;
+    height: 30px;
+    box-sizing: border-box;
+}
+
+.header-search input[type="text"]::placeholder {
+    color: #e0e0e0;
+}
+
+
+
+
+
+
